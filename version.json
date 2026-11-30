@@ -4,8 +4,8 @@
   "releasePageUrl": "https://github.com/NanditoDitama/DeskmonUpdater/releases",
   "platforms": {
     "windows-x64": {
-      "url": "https://github.com/NanditoDitama/DeskmonUpdater/releases/download/v2.0.0.0/Deskmon-1.0.3.4-win64.zip",
-      "sha256": "0eea601d7bea009c6febac80fca6b27016692a5901d1d5af8c942d59ce40867b",
+      "url": "https://github.com/NanditoDitama/DeskmonUpdater/releases/download/v1.0.3.4/Deskmon-1.0.3.4-win64.zip",
+      "sha256": "5f08d565ab082327ba40bc64784ab17d3ab5b16784fdf16eb8f3b87400c70925",
       "type": "zip"
     }
   }
