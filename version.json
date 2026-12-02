@@ -1,21 +1,21 @@
 {
-  "version": "2.0.1.1",
-  "releaseNotes": "Deskmon v2.0.1.1",
+  "version": "2.0.1.2",
+  "releaseNotes": "Deskmon v2.0.1.2",
   "releasePageUrl": "https://github.com/NanditoDitama/DeskmonUpdater/releases",
   "platforms": {
     "windows-x64": {
-      "url": "https://github.com/NanditoDitama/DeskmonUpdater/releases/download/v2.0.1.1/Deskmon-2.0.1.1-win64.zip",
-      "sha256": "3d6b0ddfeda8a1ad08572b5cde4afaca46a345efcd1880e6d68cc50f668f4168",
+      "url": "https://github.com/NanditoDitama/DeskmonUpdater/releases/download/v2.0.1.2/Deskmon-2.0.1.2-win64.zip",
+      "sha256": "11c496c8a563226e7101c13ca5d7af84d4ac3edd44045e5a2fde3adf34794414",
       "type": "zip"
     },
     "macos-universal": {
-      "url": "https://github.com/NanditoDitama/DeskmonUpdater/releases/download/v2.0.1.1/Deskmon-2.0.1.1-macos.zip",
-      "sha256": "326254a72070c392f86d0247bb77ace367a3f205ad0017f77462be12554a679a",
+      "url": "https://github.com/NanditoDitama/DeskmonUpdater/releases/download/v2.0.1.2/Deskmon-2.0.1.2-macos.zip",
+      "sha256": "cf5634b025e70f4f71cb8aaeb223c5db198165c79922b8d70403bca1e1755d0c",
       "type": "zip"
     },
     "linux-x64": {
-      "url": "https://github.com/NanditoDitama/DeskmonUpdater/releases/download/v2.0.1.1/Deskmon-2.0.1.1-linux-x64.tar.gz",
-      "sha256": "d3851fbfab7326c95725842fbe60ff761100e0f67546d513f3ebd8d73e730af3",
+      "url": "https://github.com/NanditoDitama/DeskmonUpdater/releases/download/v2.0.1.2/Deskmon-2.0.1.2-linux-x64.tar.gz",
+      "sha256": "800dc57e277edf705091309da2ad4206748acaa6296c1eed569f0a1a820d41b8",
       "type": "tar.gz"
     }
   }
